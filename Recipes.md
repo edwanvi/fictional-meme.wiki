@@ -1,6 +1,10 @@
 ## Crafting
 * Ender-Infused Leaping Boots:
- * End Hide in the typical boots pattern. (End Hide is not currently obtainable in survival.)
+ * End Hide in the typical boots pattern.
+* End Hide:
+ * Put an ender pearl above, below, and on each side of a piece of leather. Makes one.
+* Sling Ring:
+ * ![Use JEI if you can't see the image](http://i.imgur.com/5VzVypq.png) 
 
 ## Smelting
 * Withered Powder:
