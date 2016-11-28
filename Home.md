@@ -1,4 +1,4 @@
-Welcome to the fictional-meme wiki!
+Welcome to the fictional-meme wiki! This wiki is free to edit by anyone who plays with the mod, with the understanding that any changes can and will be undone if necessary.
 Getting started:
 
 1. Install Minecraft 1.10.2
